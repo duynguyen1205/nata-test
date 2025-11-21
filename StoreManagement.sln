@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreManagement.API", "StoreManagement.API\StoreManagement.API.csproj", "{603CA9AE-636B-4610-A257-F3C89AF6D4DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreManagement.SERVICE", "StoreManagement.SERVICE\StoreManagement.SERVICE.csproj", "{611CDC36-86AD-42C9-87E9-2C6868283AE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreManagement.REPOSITORY", "StoreManagement.REPOSITORY\StoreManagement.REPOSITORY.csproj", "{5398C724-B8E0-4F1C-AA27-0ABC6D398388}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{603CA9AE-636B-4610-A257-F3C89AF6D4DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{603CA9AE-636B-4610-A257-F3C89AF6D4DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{603CA9AE-636B-4610-A257-F3C89AF6D4DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{603CA9AE-636B-4610-A257-F3C89AF6D4DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{611CDC36-86AD-42C9-87E9-2C6868283AE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{611CDC36-86AD-42C9-87E9-2C6868283AE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{611CDC36-86AD-42C9-87E9-2C6868283AE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{611CDC36-86AD-42C9-87E9-2C6868283AE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5398C724-B8E0-4F1C-AA27-0ABC6D398388}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5398C724-B8E0-4F1C-AA27-0ABC6D398388}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5398C724-B8E0-4F1C-AA27-0ABC6D398388}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5398C724-B8E0-4F1C-AA27-0ABC6D398388}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

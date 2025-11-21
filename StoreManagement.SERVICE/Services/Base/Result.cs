@@ -1,0 +1,35 @@
+using StoreManagement.SERVICE.Abstractions.Base;
+
+namespace StoreManagement.SERVICE.Services.Base;
+
+public class Result<T> : IResult<T>
+{
+    public string Message { get; set; }
+    public T Data { get; set; }
+    public int StatusCode { get; set; }
+
+    public static Result<T> CreateResult(string message, int statusCode, T data)
+    {
+        return new Result<T>()
+        {
+            Message = message,
+            Data = data,
+            StatusCode = statusCode
+        };
+    }
+}
+
+public class Result : IResult
+{
+    public string Message { get; set; }
+    public int StatusCode { get; set; }
+
+    public static Result CreateResult(string message, int statusCode)
+    {
+        return new Result()
+        {
+            Message = message,
+            StatusCode = statusCode
+        };
+    }
+}
